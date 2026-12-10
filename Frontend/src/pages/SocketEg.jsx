@@ -12,7 +12,7 @@ const SocketEg = () => {
    
     useEffect(()=>{
       
-        const newsocket=io('https://mernstack-kd8f.onrender.com',{withCredentials : true});
+        const newsocket=io('https://mernstack-zwe8.onrender.com',{withCredentials : true});
         setSocket(newsocket);
         newsocket.on('connect',()=>{
             console.log("server Connected :",newsocket.id);

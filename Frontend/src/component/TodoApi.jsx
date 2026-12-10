@@ -10,7 +10,7 @@ const TodoApi = () => {
     const [task, setTask] = useState('');
     const [editing, setEditing] = useState(false);
 
-    const API = 'https://mernstack-kd8f.onrender.com/todo/';
+    const API = 'https://mernstack-zwe8.onrender.com/todo/';
     useEffect( () => {
         fetchApi();
     }, []);

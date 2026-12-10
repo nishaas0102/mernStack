@@ -10,7 +10,7 @@ const AIChat = () => {
 
     const [question, setQuestion] = useState('');
     const [answer, setAnswer] = useState('');
-    const API = 'https://mernstack-kd8f.onrender.com';
+    const API = 'https://mernstack-zwe8.onrender.com';
     const getAnswer = async(e) =>{
         e.preventDefault();
         setAnswer('');
